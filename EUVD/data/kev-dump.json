@@ -597,9 +597,12 @@
   {
     "cveId": "CVE-2019-9621",
     "euvdId": "EUVD-2019-18992",
+    "vendorProject": "Zimbra",
+    "product": "Zimbra Collaboration Suite",
     "dateAdded": "2025-07-07",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -749,9 +752,12 @@
   {
     "cveId": "CVE-2021-35464",
     "euvdId": "EUVD-2021-22106",
+    "vendorProject": "ForgeRock",
+    "product": "AM Server",
     "dateAdded": "2021-11-03",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -1144,9 +1150,12 @@
   {
     "cveId": "CVE-2019-9670",
     "euvdId": "EUVD-2019-19036",
+    "vendorProject": "Zimbra",
+    "product": "Zimbra Collaboration Suite",
     "dateAdded": "2022-01-10",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -1943,9 +1952,12 @@
   {
     "cveId": "CVE-2021-40438",
     "euvdId": "EUVD-2021-27615",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache HTTP Server",
     "dateAdded": "2021-12-01",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -2175,9 +2187,12 @@
   {
     "cveId": "CVE-2021-41773",
     "euvdId": "EUVD-2021-28781",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache HTTP Server",
     "dateAdded": "2021-11-03",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -2263,9 +2278,12 @@
   {
     "cveId": "CVE-2024-3400",
     "euvdId": "EUVD-2024-31989",
+    "vendorProject": "Palo Alto Networks",
+    "product": "PAN-OS",
     "dateAdded": "2024-04-12",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -3191,17 +3209,23 @@
   {
     "cveId": "CVE-2023-28771",
     "euvdId": "EUVD-2023-32406",
+    "vendorProject": "Zyxel",
+    "product": "USG FLEX, VPN, ATP, ZyWALL/USG",
     "dateAdded": "2023-05-31",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
     "cveId": "CVE-2020-8515",
     "euvdId": "EUVD-2020-29381",
+    "vendorProject": "DrayTek",
+    "product": "Vigor2960, Vigor3900, Vigor300B",
     "dateAdded": "2021-11-03",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -3335,9 +3359,12 @@
   {
     "cveId": "CVE-2018-13379",
     "euvdId": "EUVD-2018-5323",
+    "vendorProject": "Fortinet",
+    "product": "FortiOS, FortiProxy",
     "dateAdded": "2021-11-03",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -3909,9 +3936,12 @@
   {
     "cveId": "CVE-2023-4966",
     "euvdId": "EUVD-2023-54802",
+    "vendorProject": "Citrix",
+    "product": "Netscaler ADC, Netscaler Gateway",
     "dateAdded": "2023-10-18",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -4213,9 +4243,12 @@
   {
     "cveId": "CVE-2020-7961",
     "euvdId": "EUVD-2022-5527",
+    "vendorProject": "Liferay",
+    "product": "Liferay Portal",
     "dateAdded": "2021-11-03",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -4229,9 +4262,12 @@
   {
     "cveId": "CVE-2024-12987",
     "euvdId": "EUVD-2024-51246",
+    "vendorProject": "Draytek",
+    "product": "Vigor2960, Vigor300B",
     "dateAdded": "2025-05-15",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -5518,9 +5554,12 @@
   {
     "cveId": "CVE-2024-9474",
     "euvdId": "EUVD-2024-50354",
+    "vendorProject": "Palo Alto Networks",
+    "product": "PAN-OS",
     "dateAdded": "2024-11-18",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -6946,9 +6985,12 @@
   {
     "cveId": "CVE-2020-29583",
     "euvdId": "EUVD-2020-21944",
+    "vendorProject": "Zyxel",
+    "product": "USG, USG FLEX, ATP, VPN, NXC2500, NXC5500",
     "dateAdded": "2021-11-03",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -7576,9 +7618,12 @@
   {
     "cveId": "CVE-2023-20269",
     "euvdId": "EUVD-2023-24448",
+    "vendorProject": "Cisco",
+    "product": "Adaptive Security Appliance (ASA) Software, Firepower Threat Defense (FTD) Software",
     "dateAdded": "2023-09-13",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -7936,9 +7981,12 @@
   {
     "cveId": "CVE-2022-22536",
     "euvdId": "EUVD-2022-27682",
+    "vendorProject": "SAP",
+    "product": "Web Dispatcher, NetWeaver and ABAP Platform, Content Server",
     "dateAdded": "2022-08-18",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -8059,9 +8107,12 @@
   {
     "cveId": "CVE-2022-36804",
     "euvdId": "EUVD-2022-39504",
+    "vendorProject": "Atlassian",
+    "product": "Bitbucket Data Center, Bitbucket Server",
     "dateAdded": "2022-09-30",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -8798,9 +8849,12 @@
   {
     "cveId": "CVE-2020-15415",
     "euvdId": "EUVD-2020-7408",
+    "vendorProject": "DrayTek",
+    "product": "Vigor3900, Vigor2960, Vigor300B",
     "dateAdded": "2024-09-30",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -10380,9 +10434,12 @@
   {
     "cveId": "CVE-2025-68645",
     "euvdId": "EUVD-2025-204719",
+    "vendorProject": "Zimbra Collaboration (ZCS)",
+    "product": "Zimbra",
     "dateAdded": "2026-01-22",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -10540,9 +10597,12 @@
   {
     "cveId": "CVE-2021-3129",
     "euvdId": "EUVD-2021-0599",
+    "vendorProject": "Ignition",
+    "product": "Ignition",
     "dateAdded": "2023-09-18",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -10660,9 +10720,12 @@
   {
     "cveId": "CVE-2021-4034",
     "euvdId": "EUVD-2021-33934",
+    "vendorProject": "polkit",
+    "product": "polkit (pkexec)",
     "dateAdded": "2022-06-27",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -10716,9 +10779,12 @@
   {
     "cveId": "CVE-2021-42013",
     "euvdId": "EUVD-2021-29001",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache HTTP Server",
     "dateAdded": "2021-11-03",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -10983,17 +11049,23 @@
   {
     "cveId": "CVE-2023-41265",
     "euvdId": "EUVD-2023-45782",
+    "vendorProject": "Qlik",
+    "product": "Qlik Sense Enterprise",
     "dateAdded": "2023-12-07",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
     "cveId": "CVE-2023-41266",
     "euvdId": "EUVD-2023-45783",
+    "vendorProject": "Qlik",
+    "product": "Qlik Sense Enterprise",
     "dateAdded": "2023-12-07",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -11514,9 +11586,12 @@
   {
     "cveId": "CVE-2017-7921",
     "euvdId": "EUVD-2017-16892",
+    "vendorProject": "Hikvision",
+    "product": "IP cameras",
     "dateAdded": "2026-03-05",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -11554,9 +11629,12 @@
   {
     "cveId": "CVE-2022-1040",
     "euvdId": "EUVD-2022-24387",
+    "vendorProject": "Sophos",
+    "product": "Sophos Firewall",
     "dateAdded": "2022-03-31",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -11936,9 +12014,12 @@
   {
     "cveId": "CVE-2019-11043",
     "euvdId": "EUVD-2019-2751",
+    "vendorProject": "PHP Group",
+    "product": "PHP (PHP-FPM)",
     "dateAdded": "2022-03-25",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -12003,9 +12084,12 @@
   {
     "cveId": "CVE-2024-38475",
     "euvdId": "EUVD-2024-37356",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache HTTP Server",
     "dateAdded": "2025-05-01",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -12043,9 +12127,12 @@
   {
     "cveId": "CVE-2022-30525",
     "euvdId": "EUVD-2022-52385",
+    "vendorProject": "Zyxel",
+    "product": "USG FLEX 100(W), 200, 500, 700, USG FLEX 50(W) / USG20(W), VPN, ATP",
     "dateAdded": "2022-05-16",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -12075,9 +12162,12 @@
   {
     "cveId": "CVE-2024-40766",
     "euvdId": "EUVD-2024-38613",
+    "vendorProject": "SonicWall",
+    "product": "SonicOS",
     "dateAdded": "2024-09-09",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -12326,9 +12416,12 @@
   {
     "cveId": "CVE-2021-36260",
     "euvdId": "EUVD-2021-22880",
+    "vendorProject": "Hikvision",
+    "product": "Multiple Hikvision products",
     "dateAdded": "2022-01-10",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -12342,9 +12435,12 @@
   {
     "cveId": "CVE-2024-40711",
     "euvdId": "EUVD-2024-38578",
+    "vendorProject": "Veeam",
+    "product": "Backup and Recovery",
     "dateAdded": "2024-10-17",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -14425,9 +14521,12 @@
   {
     "cveId": "CVE-2026-109618",
     "euvdId": "EUVD-2026-107260",
+    "vendorProject": "PHP Group",
+    "product": "PHP",
     "dateAdded": "2026-10-26",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -14555,9 +14654,12 @@
   {
     "cveId": "CVE-2026-116779",
     "euvdId": "EUVD-2026-117752",
+    "vendorProject": "SignalWire",
+    "product": "FreesSWITCH",
     "dateAdded": "2026-11-09",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -14587,9 +14689,12 @@
   {
     "cveId": "CVE-2026-20320",
     "euvdId": "EUVD-2026-62586",
+    "vendorProject": "Cisco",
+    "product": "Cisco BroadWorks",
     "dateAdded": "2026-11-10",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -14887,6 +14992,36 @@
     "dateAdded": "2026-11-27",
     "sources": [
       "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2018-9995",
+    "euvdId": "EUVD-2018-21587",
+    "vendorProject": "TBK",
+    "product": "DVR4104, DVR4216 and rebranded variants",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2017-9833",
+    "euvdId": "EUVD-2017-18747",
+    "vendorProject": "Boa",
+    "product": "Boa 0.94.14rc21",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2011-3192",
+    "euvdId": "EUVD-2011-3156",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache HTTP Server",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
     ]
   }
 ]
