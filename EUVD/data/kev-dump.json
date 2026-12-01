@@ -15041,5 +15041,75 @@
     "sources": [
       "cisa_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2025-54249",
+    "euvdId": "EUVD-2025-27290",
+    "vendorProject": "Adobe",
+    "product": "Adobe Experience Manager",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2024-38474",
+    "euvdId": "EUVD-2024-37355",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache HTTP Server",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2023-2296",
+    "euvdId": "EUVD-2023-33802",
+    "vendorProject": "Softaculous",
+    "product": "Loginizer",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-46337",
+    "euvdId": "EUVD-2025-13113",
+    "vendorProject": "ADOdb",
+    "product": "ADOdb",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-41225",
+    "euvdId": "EUVD-2026-29986",
+    "vendorProject": "F5",
+    "product": "BIG-IP",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-58072",
+    "euvdId": "EUVD-2026-52761",
+    "vendorProject": "Veeam",
+    "product": "Service Provider Console",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-58073",
+    "euvdId": "EUVD-2026-52758",
+    "vendorProject": "Veeam",
+    "product": "Service Provider Console",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
   }
 ]
