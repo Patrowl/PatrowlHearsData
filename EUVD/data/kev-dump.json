@@ -15114,5 +15114,75 @@
     "sources": [
       "eukev_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2025-4388",
+    "euvdId": "EUVD-2025-13628",
+    "vendorProject": "Liferay",
+    "product": "DXP, Portal",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-4576",
+    "euvdId": "EUVD-2025-23996",
+    "vendorProject": "Liferay",
+    "product": "DXP, Portal",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2023-45648",
+    "euvdId": "EUVD-2023-2799",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache Tomcat",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2024-25608",
+    "euvdId": "EUVD-2024-22931",
+    "vendorProject": "Liferay",
+    "product": "DXP, Portal",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-29927",
+    "euvdId": "EUVD-2025-7243",
+    "vendorProject": "Vercel",
+    "product": "Next.js",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2024-37152",
+    "euvdId": "EUVD-2024-1978",
+    "vendorProject": "argoproj",
+    "product": "Argo CD",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-4123",
+    "euvdId": "EUVD-2025-16107",
+    "vendorProject": "Grafana",
+    "product": "Grafana",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
   }
 ]
