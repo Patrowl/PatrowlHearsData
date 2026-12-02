@@ -15184,5 +15184,65 @@
     "sources": [
       "eukev_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2011-2523",
+    "euvdId": "EUVD-2011-2508",
+    "vendorProject": "vsftpd",
+    "product": "vsftpd",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2018-11714",
+    "euvdId": "EUVD-2018-3733",
+    "vendorProject": "TP-Link",
+    "product": "TL-WR840N v5, TL-WR841N v13",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-86934",
+    "euvdId": "EUVD-2026-85431",
+    "vendorProject": "Claris",
+    "product": "FileMaker Server",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2022-0342",
+    "euvdId": "EUVD-2022-15502",
+    "vendorProject": "Zyxel",
+    "product": "ATP series firmware, NSG series firmware, USG FLEX series firmware, USG/Zywall series Firmware, VPN series Firmware",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2021-38314",
+    "euvdId": "EUVD-2021-24767",
+    "vendorProject": "Redux.io",
+    "product": "Gutenberg Template Library \u0026 Redux Framework",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2013-6117",
+    "euvdId": "EUVD-2013-5946",
+    "vendorProject": "Dahua",
+    "product": "DVR",
+    "dateAdded": "2026-11-23",
+    "sources": [
+      "eukev_kev"
+    ]
   }
 ]
