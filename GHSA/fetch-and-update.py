@@ -24,6 +24,7 @@
 # OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 # OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+import csv
 import os
 import shutil
 import git
@@ -36,6 +37,7 @@ BASEDIR = os.path.dirname(os.path.realpath(__file__))
 BASEDIR_DATA = f"{BASEDIR}/data"
 BASEDIR_TMP = f"{BASEDIR}/tmp"
 BASEDIR_ADV = f"{BASEDIR_TMP}/advisories/github-reviewed"
+MAPPING_PATH = f"{BASEDIR_DATA}/cve-ghsa-mapping.csv"
 
 # Format references to the required structure
 def format_references(references):
@@ -103,6 +105,34 @@ def format_cpes(affected):
         configurations["nodes"].append(node)
 
     return configurations
+
+def collect_cve_mapping():
+    rows = set()
+    for subdir, reviewed in (("github-reviewed", "true"), ("unreviewed", "false")):
+        for root, _, files in os.walk(f"{BASEDIR_TMP}/advisories/{subdir}"):
+            for filename in files:
+                if not filename.endswith(".json"):
+                    continue
+                with open(os.path.join(root, filename), "r") as f:
+                    ghsa_data = json.load(f)
+                if ghsa_data.get("withdrawn"):
+                    continue
+                for alias in ghsa_data.get("aliases", []):
+                    if alias.startswith("CVE-"):
+                        rows.add((ghsa_data["id"], alias, reviewed))
+    return rows
+
+def write_cve_mapping(rows):
+    if not rows:
+        print("[-] No CVE-to-GHSA pair found, mapping left unchanged.")
+        return
+    tmp_path = f"{MAPPING_PATH}.tmp"
+    with open(tmp_path, "w", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["ghsa_id", "cve_id", "reviewed"])
+        writer.writerows(sorted(rows, key=lambda row: (row[1], row[0])))
+    os.replace(tmp_path, MAPPING_PATH)
+    print(f"[+] CVE-to-GHSA mapping saved to {MAPPING_PATH} ({len(rows)} pairs).")
 
 
 print("[+] Downloading GHSA reports from Github repo github/advisory-database")
@@ -186,3 +216,5 @@ for year in range(2017, datetime.datetime.now().year + 1):
 
                                     with open(f"{BASEDIR_DATA}/{cve_year}/{cve_id}.json", "w") as f_out:
                                         json.dump(cve_content, f_out, indent=4)
+
+write_cve_mapping(collect_cve_mapping())
