@@ -15256,9 +15256,12 @@
   {
     "cveId": "CVE-2026-139934",
     "euvdId": "EUVD-2026-143799",
+    "vendorProject": "Microsoft",
+    "product": "Azure API Management (APIM)",
     "dateAdded": "2026-12-04",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
