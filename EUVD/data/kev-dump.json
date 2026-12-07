@@ -15282,6 +15282,7 @@
   },
   {
     "cveId": "CVE-2026-145693",
+    "euvdId": "EUVD-2026-146968",
     "dateAdded": "2026-12-07",
     "sources": [
       "cisa_kev"
