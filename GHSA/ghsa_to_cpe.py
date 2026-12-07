@@ -61,7 +61,7 @@ def fetch_json(url: str) -> dict[str, Any]:
 def cpe_component(value: str) -> str:
     """Return a conservative CPE 2.3 formatted-string component."""
     value = value.strip().lower()
-    value = value.removeprefix("@")
+    value = value.lstrip("@")
     value = re.sub(r"[\s/]+", "_", value)
     value = re.sub(r"[^a-z0-9._-]", "_", value)
     value = re.sub(r"_+", "_", value).strip("_")
