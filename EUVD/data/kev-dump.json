@@ -14922,9 +14922,12 @@
   {
     "cveId": "CVE-2026-133323",
     "euvdId": "EUVD-2026-130382",
-    "dateAdded": "2026-11-25",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "dateAdded": "2026-11-10",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -14938,17 +14941,23 @@
   {
     "cveId": "CVE-2026-133303",
     "euvdId": "EUVD-2026-130376",
-    "dateAdded": "2026-11-25",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "dateAdded": "2026-11-10",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
     "cveId": "CVE-2026-133311",
     "euvdId": "EUVD-2026-130381",
-    "dateAdded": "2026-11-25",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "dateAdded": "2026-11-10",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -15288,6 +15297,16 @@
     "dateAdded": "2026-12-07",
     "sources": [
       "cisa_kev",
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-52913",
+    "euvdId": "EUVD-2025-24008",
+    "vendorProject": "Mitel",
+    "product": "NuPoint Unified Messaging (NPM) component of Mitel MiCollab",
+    "dateAdded": "2026-12-02",
+    "sources": [
       "eukev_kev"
     ]
   }
