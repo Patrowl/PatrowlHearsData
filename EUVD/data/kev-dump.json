@@ -6929,9 +6929,12 @@
   {
     "cveId": "CVE-2024-36401",
     "euvdId": "EUVD-2024-2280",
-    "dateAdded": "2024-07-15",
+    "vendorProject": "Geoserver",
+    "product": "Geoserver",
+    "dateAdded": "2024-07-01",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
