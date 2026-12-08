@@ -15283,9 +15283,12 @@
   {
     "cveId": "CVE-2026-145693",
     "euvdId": "EUVD-2026-146968",
+    "vendorProject": "Microsoft",
+    "product": "Microsoft Exchange Server Subscription Edition RTM",
     "dateAdded": "2026-12-07",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   }
 ]
