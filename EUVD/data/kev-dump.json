@@ -15344,5 +15344,21 @@
     "sources": [
       "cisa_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2026-23871",
+    "euvdId": "EUVD-2026-131648",
+    "dateAdded": "2026-12-09",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-52910",
+    "euvdId": "EUVD-2026-38034",
+    "dateAdded": "2026-12-09",
+    "sources": [
+      "cisa_kev"
+    ]
   }
 ]
