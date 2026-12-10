@@ -15316,17 +15316,23 @@
   {
     "cveId": "CVE-2026-142748",
     "euvdId": "EUVD-2026-149816",
+    "vendorProject": "Microsoft",
+    "product": "Microsoft .NET Framework",
     "dateAdded": "2026-12-09",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
     "cveId": "CVE-2026-145717",
     "euvdId": "EUVD-2026-151540",
-    "dateAdded": "2026-12-09",
+    "vendorProject": "F5",
+    "product": "BIG-IP",
+    "dateAdded": "2024-12-05",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
