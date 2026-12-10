@@ -15366,5 +15366,32 @@
     "sources": [
       "cisa_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2026-0342",
+    "euvdId": "EUVD-2026-152142",
+    "dateAdded": "2026-12-10",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-147577",
+    "euvdId": "EUVD-2026-152089",
+    "vendorProject": "Fortinet",
+    "product": "FortiManager (Cloud), FortiAnalyzer (Cloud)",
+    "dateAdded": "2026-12-09",
+    "sources": [
+      "cisa_kev",
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-136858",
+    "euvdId": "EUVD-2026-141890",
+    "dateAdded": "2026-12-10",
+    "sources": [
+      "cisa_kev"
+    ]
   }
 ]
