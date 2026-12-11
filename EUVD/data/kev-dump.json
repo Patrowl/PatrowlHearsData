@@ -435,7 +435,7 @@
     "cveId": "CVE-2023-3519",
     "euvdId": "EUVD-2023-44176",
     "vendorProject": "Citrix",
-    "product": "Citrix ADC and Citrix Gateway",
+    "product": "NetScaler ADC and NetScaler Gateway",
     "dateAdded": "2023-07-19",
     "sources": [
       "cisa_kev",
@@ -3603,7 +3603,7 @@
     "cveId": "CVE-2024-8963",
     "euvdId": "EUVD-2024-49510",
     "vendorProject": "Ivanti",
-    "product": "CSA (Cloud Services Appliance)",
+    "product": "Cloud Services Appliance (CSA)",
     "dateAdded": "2024-09-19",
     "sources": [
       "cisa_kev",
@@ -5822,7 +5822,7 @@
     "cveId": "CVE-2024-8190",
     "euvdId": "EUVD-2024-49004",
     "vendorProject": "Ivanti",
-    "product": "CSA (Cloud Services Appliance)",
+    "product": "Cloud Services Appliance (CSA)",
     "dateAdded": "2024-09-13",
     "sources": [
       "cisa_kev",
@@ -5964,7 +5964,7 @@
     "cveId": "CVE-2025-6543",
     "euvdId": "EUVD-2025-19085",
     "vendorProject": "Citrix",
-    "product": "Citrix ADC and Citrix Gateway",
+    "product": "NetScaler ADC and NetScaler Gateway",
     "dateAdded": "2025-06-30",
     "sources": [
       "cisa_kev",
@@ -7443,7 +7443,8 @@
     "cveId": "CVE-2017-0144",
     "euvdId": "EUVD-2017-0511",
     "vendorProject": "Microsoft",
-    "product": "Windows (SMBv1 - EternalBlue)",
+    "product": "Windows (SMBv1)",
+    "vulnerabilityName": "EternalBlue",
     "dateAdded": "2022-02-10",
     "sources": [
       "cisa_kev",
@@ -8060,7 +8061,7 @@
     "cveId": "CVE-2024-9380",
     "euvdId": "EUVD-2024-49898",
     "vendorProject": "Ivanti",
-    "product": "CSA (Cloud Services Appliance)",
+    "product": "Cloud Services Appliance (CSA)",
     "dateAdded": "2024-10-09",
     "sources": [
       "cisa_kev",
@@ -12029,7 +12030,7 @@
     "cveId": "CVE-2026-1281",
     "euvdId": "EUVD-2026-4940",
     "vendorProject": "Ivanti",
-    "product": "Endpoint Manager Mobile",
+    "product": "Endpoint Manager Mobile (EPMM)",
     "dateAdded": "2026-01-29",
     "sources": [
       "cisa_kev",
@@ -12604,7 +12605,7 @@
     "cveId": "CVE-2026-1340",
     "euvdId": "EUVD-2026-4936",
     "vendorProject": "Ivanti",
-    "product": "Endpoint Manager Mobile",
+    "product": "Endpoint Manager Mobile (EPMM)",
     "dateAdded": "2026-01-29",
     "sources": [
       "cisa_kev",
@@ -15318,6 +15319,7 @@
     "euvdId": "EUVD-2026-149816",
     "vendorProject": "Microsoft",
     "product": "Microsoft .NET Framework",
+    "vulnerabilityName": "NemesIIS",
     "dateAdded": "2026-12-09",
     "sources": [
       "cisa_kev",
@@ -15397,9 +15399,12 @@
   {
     "cveId": "CVE-2026-105519",
     "euvdId": "EUVD-2026-153468",
+    "vendorProject": "Microsoft",
+    "product": "Internet Information Services (IIS) on Windows and Windows Server",
     "dateAdded": "2026-12-10",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   }
 ]
