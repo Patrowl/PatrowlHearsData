@@ -61,7 +61,7 @@ git pull
 	env/bin/python CWE/fetch-and-update.py
 	env/bin/python ATTACK/fetch-and-update.py
 	env/bin/python CPE/fetch-and-update.py
-	env/bin/python CVE/fetch-and-update.py
+	env/bin/python CVE/fetch-and-update.apis.py
 	env/bin/python EUVD/fetch-and-update.py
 	env/bin/python VIA/fetch-and-update.py
 	env/bin/python EPSS/fetch-and-update.py
