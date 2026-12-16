@@ -15440,5 +15440,15 @@
     "sources": [
       "cisa_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2026-123910",
+    "euvdId": "EUVD-2026-136173",
+    "vendorProject": "VMware",
+    "product": "VMware ESX",
+    "dateAdded": "2026-11-24",
+    "sources": [
+      "eukev_kev"
+    ]
   }
 ]
