@@ -14439,9 +14439,12 @@
   {
     "cveId": "CVE-2026-102764",
     "euvdId": "EUVD-2026-102427",
+    "vendorProject": "BeyondTrust",
+    "product": "Remote Support",
     "dateAdded": "2026-10-16",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -14552,9 +14555,12 @@
   {
     "cveId": "CVE-2026-111497",
     "euvdId": "EUVD-2026-108169",
+    "vendorProject": "Google",
+    "product": "Brotli",
     "dateAdded": "2026-10-27",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -15261,9 +15267,12 @@
   {
     "cveId": "CVE-2026-87887",
     "euvdId": "EUVD-2026-143373",
+    "vendorProject": "Acronis",
+    "product": "Acronis Backup plugin for cPanel \u0026 WHM, Acronis Backup extension for Plesk",
     "dateAdded": "2026-12-03",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -15340,17 +15349,23 @@
   {
     "cveId": "CVE-2026-131530",
     "euvdId": "EUVD-2026-151655",
+    "vendorProject": "Cisco",
+    "product": "Cisco Secure Email Gateway",
     "dateAdded": "2026-12-09",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
     "cveId": "CVE-2026-144435",
     "euvdId": "EUVD-2026-151552",
+    "vendorProject": "F5",
+    "product": "F5 AI Guardrails and Red Team",
     "dateAdded": "2026-12-09",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -15456,6 +15471,26 @@
     "euvdId": "EUVD-2026-155651",
     "vendorProject": "Trellix",
     "product": "Trellix HX Console",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-54196",
+    "euvdId": "EUVD-2026-37637",
+    "vendorProject": "Jetmonsters",
+    "product": "JetFormBuilder",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-4373",
+    "euvdId": "EUVD-2026-14240",
+    "vendorProject": "jetmonsters",
+    "product": "JetFormBuilder",
     "dateAdded": "2026-12-16",
     "sources": [
       "eukev_kev"
