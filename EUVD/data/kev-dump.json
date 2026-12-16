@@ -15071,6 +15071,7 @@
     "product": "Adobe Experience Manager",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15081,6 +15082,7 @@
     "product": "Apache HTTP Server",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15101,6 +15103,7 @@
     "product": "ADOdb",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15111,6 +15114,7 @@
     "product": "BIG-IP",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15121,6 +15125,7 @@
     "product": "Service Provider Console",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15131,6 +15136,7 @@
     "product": "Service Provider Console",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15141,6 +15147,7 @@
     "product": "DXP, Portal",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15151,6 +15158,7 @@
     "product": "DXP, Portal",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15161,6 +15169,7 @@
     "product": "Apache Tomcat",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15171,6 +15180,7 @@
     "product": "DXP, Portal",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15181,6 +15191,7 @@
     "product": "Next.js",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15191,6 +15202,7 @@
     "product": "Argo CD",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15201,6 +15213,7 @@
     "product": "Grafana",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15231,6 +15244,7 @@
     "product": "FileMaker Server",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15241,6 +15255,7 @@
     "product": "ATP series firmware, NSG series firmware, USG FLEX series firmware, USG/Zywall series Firmware, VPN series Firmware",
     "dateAdded": "2026-11-23",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15494,6 +15509,54 @@
     "dateAdded": "2026-12-16",
     "sources": [
       "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2022-26771",
+    "euvdId": "EUVD-2022-31321",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-142383",
+    "euvdId": "EUVD-2026-152097",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2024-3157",
+    "euvdId": "EUVD-2024-31754",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-131524",
+    "euvdId": "EUVD-2026-158613",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-120017",
+    "euvdId": "EUVD-2026-120700",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2022-32793",
+    "euvdId": "EUVD-2022-35859",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
     ]
   }
 ]
