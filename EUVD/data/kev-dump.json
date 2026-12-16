@@ -15450,5 +15450,15 @@
     "sources": [
       "eukev_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2026-107105",
+    "euvdId": "EUVD-2026-155651",
+    "vendorProject": "Trellix",
+    "product": "Trellix HX Console",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "eukev_kev"
+    ]
   }
 ]
