@@ -15601,5 +15601,13 @@
     "sources": [
       "cisa_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2026-133146",
+    "euvdId": "EUVD-2026-160005",
+    "dateAdded": "2026-12-17",
+    "sources": [
+      "cisa_kev"
+    ]
   }
 ]
