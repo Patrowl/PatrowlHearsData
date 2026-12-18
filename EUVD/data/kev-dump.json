@@ -15562,9 +15562,12 @@
   {
     "cveId": "CVE-2026-145705",
     "euvdId": "EUVD-2026-148868",
+    "vendorProject": "Microsoft",
+    "product": "Windows Server 2025/2022/2019, Windows 11, Windows 10",
     "dateAdded": "2026-12-16",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
