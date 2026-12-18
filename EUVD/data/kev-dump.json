@@ -15613,5 +15613,15 @@
     "sources": [
       "cisa_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2026-85978",
+    "euvdId": "EUVD-2026-74794",
+    "vendorProject": "Perforce",
+    "product": "Akana",
+    "dateAdded": "2026-12-10",
+    "sources": [
+      "eukev_kev"
+    ]
   }
 ]
