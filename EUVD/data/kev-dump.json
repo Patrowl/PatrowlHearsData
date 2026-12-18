@@ -11064,12 +11064,9 @@
   {
     "cveId": "CVE-2023-41266",
     "euvdId": "EUVD-2023-45783",
-    "vendorProject": "Qlik",
-    "product": "Qlik Sense Enterprise",
     "dateAdded": "2023-12-07",
     "sources": [
-      "cisa_kev",
-      "eukev_kev"
+      "cisa_kev"
     ]
   },
   {
@@ -12439,12 +12436,9 @@
   {
     "cveId": "CVE-2024-40711",
     "euvdId": "EUVD-2024-38578",
-    "vendorProject": "Veeam",
-    "product": "Backup and Recovery",
     "dateAdded": "2024-10-17",
     "sources": [
-      "cisa_kev",
-      "eukev_kev"
+      "cisa_kev"
     ]
   },
   {
@@ -15065,221 +15059,6 @@
     ]
   },
   {
-    "cveId": "CVE-2025-54249",
-    "euvdId": "EUVD-2025-27290",
-    "vendorProject": "Adobe",
-    "product": "Adobe Experience Manager",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2024-38474",
-    "euvdId": "EUVD-2024-37355",
-    "vendorProject": "Apache Software Foundation",
-    "product": "Apache HTTP Server",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2023-2296",
-    "euvdId": "EUVD-2023-33802",
-    "vendorProject": "Softaculous",
-    "product": "Loginizer",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2025-46337",
-    "euvdId": "EUVD-2025-13113",
-    "vendorProject": "ADOdb",
-    "product": "ADOdb",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2026-41225",
-    "euvdId": "EUVD-2026-29986",
-    "vendorProject": "F5",
-    "product": "BIG-IP",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2026-58072",
-    "euvdId": "EUVD-2026-52761",
-    "vendorProject": "Veeam",
-    "product": "Service Provider Console",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2026-58073",
-    "euvdId": "EUVD-2026-52758",
-    "vendorProject": "Veeam",
-    "product": "Service Provider Console",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2025-4388",
-    "euvdId": "EUVD-2025-13628",
-    "vendorProject": "Liferay",
-    "product": "DXP, Portal",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2025-4576",
-    "euvdId": "EUVD-2025-23996",
-    "vendorProject": "Liferay",
-    "product": "DXP, Portal",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2023-45648",
-    "euvdId": "EUVD-2023-2799",
-    "vendorProject": "Apache Software Foundation",
-    "product": "Apache Tomcat",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2024-25608",
-    "euvdId": "EUVD-2024-22931",
-    "vendorProject": "Liferay",
-    "product": "DXP, Portal",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2025-29927",
-    "euvdId": "EUVD-2025-7243",
-    "vendorProject": "Vercel",
-    "product": "Next.js",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2024-37152",
-    "euvdId": "EUVD-2024-1978",
-    "vendorProject": "argoproj",
-    "product": "Argo CD",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2025-4123",
-    "euvdId": "EUVD-2025-16107",
-    "vendorProject": "Grafana",
-    "product": "Grafana",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2011-2523",
-    "euvdId": "EUVD-2011-2508",
-    "vendorProject": "vsftpd",
-    "product": "vsftpd",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2018-11714",
-    "euvdId": "EUVD-2018-3733",
-    "vendorProject": "TP-Link",
-    "product": "TL-WR840N v5, TL-WR841N v13",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2026-86934",
-    "euvdId": "EUVD-2026-85431",
-    "vendorProject": "Claris",
-    "product": "FileMaker Server",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2022-0342",
-    "euvdId": "EUVD-2022-15502",
-    "vendorProject": "Zyxel",
-    "product": "ATP series firmware, NSG series firmware, USG FLEX series firmware, USG/Zywall series Firmware, VPN series Firmware",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "cisa_kev",
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2021-38314",
-    "euvdId": "EUVD-2021-24767",
-    "vendorProject": "Redux.io",
-    "product": "Gutenberg Template Library \u0026 Redux Framework",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "eukev_kev"
-    ]
-  },
-  {
-    "cveId": "CVE-2013-6117",
-    "euvdId": "EUVD-2013-5946",
-    "vendorProject": "Dahua",
-    "product": "DVR",
-    "dateAdded": "2026-11-23",
-    "sources": [
-      "eukev_kev"
-    ]
-  },
-  {
     "cveId": "CVE-2026-87887",
     "euvdId": "EUVD-2026-143373",
     "vendorProject": "Acronis",
@@ -15520,8 +15299,48 @@
     ]
   },
   {
+    "cveId": "CVE-2026-41225",
+    "euvdId": "EUVD-2026-29986",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-46337",
+    "euvdId": "EUVD-2025-13113",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-54249",
+    "euvdId": "EUVD-2025-27290",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
     "cveId": "CVE-2026-142383",
     "euvdId": "EUVD-2026-152097",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2022-0342",
+    "euvdId": "EUVD-2022-15502",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-4388",
+    "euvdId": "EUVD-2025-13628",
     "dateAdded": "2026-12-16",
     "sources": [
       "cisa_kev"
@@ -15552,8 +15371,88 @@
     ]
   },
   {
+    "cveId": "CVE-2024-25608",
+    "euvdId": "EUVD-2024-22931",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2023-45648",
+    "euvdId": "EUVD-2023-2799",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
     "cveId": "CVE-2022-32793",
     "euvdId": "EUVD-2022-35859",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-4576",
+    "euvdId": "EUVD-2025-23996",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-58072",
+    "euvdId": "EUVD-2026-52761",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-58073",
+    "euvdId": "EUVD-2026-52758",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2024-37152",
+    "euvdId": "EUVD-2024-1978",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-4123",
+    "euvdId": "EUVD-2025-16107",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2024-38474",
+    "euvdId": "EUVD-2024-37355",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-86934",
+    "euvdId": "EUVD-2026-85431",
+    "dateAdded": "2026-12-16",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2025-29927",
+    "euvdId": "EUVD-2025-7243",
     "dateAdded": "2026-12-16",
     "sources": [
       "cisa_kev"
