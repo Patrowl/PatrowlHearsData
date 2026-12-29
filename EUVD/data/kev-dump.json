@@ -15718,5 +15718,36 @@
     "sources": [
       "eukev_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2020-15175",
+    "euvdId": "EUVD-2020-7244",
+    "dateAdded": "2026-12-29",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-161211",
+    "euvdId": "EUVD-2026-169040",
+    "dateAdded": "2026-12-29",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-149358",
+    "dateAdded": "2026-12-29",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-52728",
+    "euvdId": "EUVD-2026-166065",
+    "dateAdded": "2026-12-29",
+    "sources": [
+      "cisa_kev"
+    ]
   }
 ]
