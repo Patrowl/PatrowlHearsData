@@ -15698,5 +15698,25 @@
     "sources": [
       "cisa_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2026-145723",
+    "euvdId": "EUVD-2026-168758",
+    "vendorProject": "Systancia",
+    "product": "CyberElements Gate and CyberElements Cleanroom",
+    "dateAdded": "2026-12-07",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-145722",
+    "euvdId": "EUVD-2026-168757",
+    "vendorProject": "Systancia",
+    "product": "CyberElements Gate and CyberElements Cleanroom",
+    "dateAdded": "2026-12-07",
+    "sources": [
+      "eukev_kev"
+    ]
   }
 ]
