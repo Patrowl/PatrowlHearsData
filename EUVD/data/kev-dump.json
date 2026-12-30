@@ -15267,6 +15267,7 @@
     "product": "Trellix HX Console",
     "dateAdded": "2026-12-16",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15476,6 +15477,7 @@
     "product": "Trellix HX Console",
     "dateAdded": "2026-12-16",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15486,6 +15488,7 @@
     "product": "Trellix HX Console",
     "dateAdded": "2026-12-16",
     "sources": [
+      "cisa_kev",
       "eukev_kev"
     ]
   },
@@ -15508,9 +15511,12 @@
   {
     "cveId": "CVE-2026-133146",
     "euvdId": "EUVD-2026-160005",
+    "vendorProject": "Ping Identity",
+    "product": "PingAM",
     "dateAdded": "2026-12-17",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -15757,6 +15763,66 @@
     "product": "Linux",
     "vulnerabilityName": "DirtyWrap",
     "dateAdded": "2026-12-30",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-149566",
+    "euvdId": "EUVD-2026-159986",
+    "dateAdded": "2026-12-30",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-160616",
+    "euvdId": "EUVD-2026-169244",
+    "dateAdded": "2026-12-30",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-160618",
+    "euvdId": "EUVD-2026-169247",
+    "dateAdded": "2026-12-30",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-160619",
+    "euvdId": "EUVD-2026-169242",
+    "dateAdded": "2026-12-30",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-94182",
+    "euvdId": "EUVD-2026-152394",
+    "dateAdded": "2026-12-30",
+    "sources": [
+      "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-149359",
+    "euvdId": "EUVD-2026-161267",
+    "vendorProject": "UBIKA SAS",
+    "product": "WAAP Gateway and UBIKA Cloud Protector",
+    "dateAdded": "2026-12-23",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-13312",
+    "euvdId": "EUVD-2026-120808",
+    "vendorProject": "Axis Communications AB",
+    "product": "AXIS Camera Station 5 and AXIS Camera Station Pro",
+    "dateAdded": "2026-12-23",
     "sources": [
       "eukev_kev"
     ]
