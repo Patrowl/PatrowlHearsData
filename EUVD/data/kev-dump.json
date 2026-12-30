@@ -15749,5 +15749,16 @@
     "sources": [
       "cisa_kev"
     ]
+  },
+  {
+    "cveId": "CVE-2026-145930",
+    "euvdId": "EUVD-2026-158386",
+    "vendorProject": "Linux",
+    "product": "Linux",
+    "vulnerabilityName": "DirtyWrap",
+    "dateAdded": "2026-12-30",
+    "sources": [
+      "eukev_kev"
+    ]
   }
 ]
