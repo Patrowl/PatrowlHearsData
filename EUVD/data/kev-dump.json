@@ -15744,9 +15744,12 @@
   {
     "cveId": "CVE-2026-149358",
     "euvdId": "EUVD-2026-172500",
+    "vendorProject": "CAREL Industries S.p.A.",
+    "product": "boss, boss one, boss micro and boss mini",
     "dateAdded": "2026-12-29",
     "sources": [
-      "cisa_kev"
+      "cisa_kev",
+      "eukev_kev"
     ]
   },
   {
@@ -15834,6 +15837,26 @@
     "dateAdded": "2026-12-31",
     "sources": [
       "cisa_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-61550",
+    "euvdId": "EUVD-2026-83208",
+    "vendorProject": "Icinga",
+    "product": "Icinga 2",
+    "dateAdded": "2027-01-01",
+    "sources": [
+      "eukev_kev"
+    ]
+  },
+  {
+    "cveId": "CVE-2026-87756",
+    "euvdId": "EUVD-2026-121216",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache TomEE",
+    "dateAdded": "2027-01-01",
+    "sources": [
+      "eukev_kev"
     ]
   }
 ]
